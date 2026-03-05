@@ -38,9 +38,9 @@ async function main() {
     process.on('SIGINT', shutdown);
     process.on('SIGTERM', shutdown);
 
-    // Start bot
+    // Start bot (awaits to keep process alive)
     console.log('🚀 Starting CashFlow Chat bot...');
-    bot.start();
+    await bot.start();
     console.log('✅ CashFlow Chat is running!');
 
   } catch (error) {

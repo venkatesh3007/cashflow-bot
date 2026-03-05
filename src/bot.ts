@@ -509,10 +509,10 @@ All future transactions will be recorded in this book.
     }
   }
 
-  start() {
+  async start() {
     console.log('🤖 CashFlow Chat bot starting...');
-    this.bot.start();
     console.log('✅ CashFlow Chat bot is running!');
+    await this.bot.start();
   }
 
   stop() {
